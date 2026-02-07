@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grade Calculator</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>📊 Grade Calculator</h1>
+            <p>Check your grade instantly</p>
+        </header>
+
+        <div class="main-card">
+            <div class="input-section">
+                <label for="score">What's your score?</label>
+                <input 
+                    type="number" 
+                    id="score" 
+                    min="0" 
+                    max="100" 
+                    placeholder="Enter 0-100" 
+                    class="score-input"
+                >
+                <button class="calculate-btn" onclick="calculateGrade()">Get Grade</button>
+                <div class="error-message" id="errorMessage"></div>
+            </div>
+
+            <div class="result-section" id="resultSection" style="display: none;">
+                <div class="result-display">
+                    <div class="grade-big" id="gradeLetter">-</div>
+                    <div class="grade-message" id="gradeMessage">-</div>
+                    <div class="score-display" id="scoreDisplay">-</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="grade-scale-simple">
+            <div class="scale-item grade-a">A: 90-100</div>
+            <div class="scale-item grade-b">B: 80-89</div>
+            <div class="scale-item grade-c">C: 70-79</div>
+            <div class="scale-item grade-d">D: 60-69</div>
+            <div class="scale-item grade-f">F: Below 60</div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
